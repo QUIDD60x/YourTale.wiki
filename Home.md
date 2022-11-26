@@ -1,0 +1,1 @@
+Will update this later. Go to https://www.quiddcorp.com/my-creations/your-tale for Your Tale info.
