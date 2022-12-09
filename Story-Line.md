@@ -1,4 +1,4 @@
-<h1> This is mostly just ramblings, so I might have an idea on what to do with the mod content-wise (and progression wise).
+<h2> This is mostly just ramblings, so I might have an idea on what to do with the mod content-wise (and progression wise).
 
 This will provide no tutorial, or much of useful information at the time of writing this (This is mostly just as a creative outlet). It will also probably not make sense for a while, until I get a grasp on how I want this mod to go forward. Anywho, here's some writing.
 
